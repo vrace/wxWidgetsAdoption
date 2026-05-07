@@ -1,0 +1,5 @@
+{
+    "cmake.configureSettings": {
+        "CMAKE_TOOLCHAIN_FILE": "${userHome}/Documents/vcpkg/scripts/buildsystems/vcpkg.cmake"
+    }
+}
